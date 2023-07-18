@@ -1,5 +1,9 @@
-Welcome to the APIBank-em-Node.js-com-RabbitMQ-e-MongoDB!
+# Welcome to the APIBank-em-Node.js-com-RabbitMQ-e-MongoDB!
+
+I developed this API for an internship program. Card API with RabbitMQ and MongoBD
 
 
-I DEVELOPED THIS API FOR AN INTERNSHIP PROGRAM.
-CARD API WITH RABBITMQ AND MONGOBD
+
+
+I hope you like it and help you, any questions or suggestions for changes, I am at your disposal.
+
